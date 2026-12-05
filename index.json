@@ -1,0 +1,110 @@
+{
+ "schema": "civic-perks.osm-places/country/1/index",
+ "country": {
+  "iso": "PT",
+  "name": "Portugal"
+ },
+ "at": "2026-12-05T03:02:24Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 191282,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11405,
+   "bytes": 899769
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11397,
+   "bytes": 899723
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 10943,
+   "bytes": 899797
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 11198,
+   "bytes": 899754
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 11397,
+   "bytes": 899768
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 11269,
+   "bytes": 899820
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 11290,
+   "bytes": 899788
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 10911,
+   "bytes": 899741
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 11056,
+   "bytes": 899772
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 10975,
+   "bytes": 899826
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 10990,
+   "bytes": 899755
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 10863,
+   "bytes": 899756
+  },
+  {
+   "file": "places/part-0013.json",
+   "count": 10900,
+   "bytes": 899761
+  },
+  {
+   "file": "places/part-0014.json",
+   "count": 11271,
+   "bytes": 899814
+  },
+  {
+   "file": "places/part-0015.json",
+   "count": 11047,
+   "bytes": 899777
+  },
+  {
+   "file": "places/part-0016.json",
+   "count": 11146,
+   "bytes": 899731
+  },
+  {
+   "file": "places/part-0017.json",
+   "count": 11049,
+   "bytes": 899754
+  },
+  {
+   "file": "places/part-0018.json",
+   "count": 2175,
+   "bytes": 178170
+  }
+ ],
+ "bytes": 15474276,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "repository": "civic-perks-osm-pt",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
