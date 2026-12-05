@@ -4,210 +4,378 @@
   "iso": "PT",
   "name": "Portugal"
  },
- "at": "2026-12-05T21:18:28Z",
+ "at": "2026-12-05T21:36:46Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 303869,
+ "count": 653317,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11177,
-   "bytes": 899728,
+   "count": 12730,
+   "bytes": 899782,
    "south": 28.4694,
-   "north": 32.8251
+   "north": 32.6731
   },
   {
    "file": "places/part-0002.json",
-   "count": 11502,
-   "bytes": 899725,
-   "south": 32.8251,
-   "north": 37.1318
+   "count": 12525,
+   "bytes": 899742,
+   "south": 32.6731,
+   "north": 32.8651
   },
   {
    "file": "places/part-0003.json",
-   "count": 11290,
-   "bytes": 899833,
-   "south": 37.1317,
-   "north": 37.7515
+   "count": 13284,
+   "bytes": 899737,
+   "south": 32.8651,
+   "north": 37.0832
   },
   {
    "file": "places/part-0004.json",
-   "count": 10933,
-   "bytes": 899754,
-   "south": 37.7515,
-   "north": 38.444
+   "count": 13641,
+   "bytes": 899757,
+   "south": 37.0831,
+   "north": 37.1084
   },
   {
    "file": "places/part-0005.json",
-   "count": 10686,
-   "bytes": 899782,
-   "south": 38.4439,
-   "north": 38.5835
+   "count": 13336,
+   "bytes": 899775,
+   "south": 37.1083,
+   "north": 37.167
   },
   {
    "file": "places/part-0006.json",
-   "count": 10453,
-   "bytes": 899735,
-   "south": 38.5834,
-   "north": 38.6612
+   "count": 12877,
+   "bytes": 899739,
+   "south": 37.1669,
+   "north": 37.6997
   },
   {
    "file": "places/part-0007.json",
-   "count": 10850,
-   "bytes": 899776,
-   "south": 38.6611,
-   "north": 38.7045
+   "count": 12628,
+   "bytes": 899740,
+   "south": 37.6996,
+   "north": 37.9573
   },
   {
    "file": "places/part-0008.json",
-   "count": 10982,
-   "bytes": 899779,
-   "south": 38.7044,
-   "north": 38.7196
+   "count": 12844,
+   "bytes": 899738,
+   "south": 37.9572,
+   "north": 38.4212
   },
   {
    "file": "places/part-0009.json",
-   "count": 10892,
-   "bytes": 899728,
-   "south": 38.7195,
-   "north": 38.743
+   "count": 12406,
+   "bytes": 899745,
+   "south": 38.4211,
+   "north": 38.5347
   },
   {
    "file": "places/part-0010.json",
-   "count": 10828,
-   "bytes": 899777,
-   "south": 38.7429,
-   "north": 38.7687
+   "count": 12632,
+   "bytes": 899760,
+   "south": 38.5346,
+   "north": 38.5847
   },
   {
    "file": "places/part-0011.json",
-   "count": 10633,
-   "bytes": 899817,
-   "south": 38.7686,
-   "north": 38.8252
+   "count": 12089,
+   "bytes": 899776,
+   "south": 38.5846,
+   "north": 38.6445
   },
   {
    "file": "places/part-0012.json",
-   "count": 10636,
-   "bytes": 899782,
-   "south": 38.8251,
-   "north": 39.0201
+   "count": 12407,
+   "bytes": 899764,
+   "south": 38.6444,
+   "north": 38.6737
   },
   {
    "file": "places/part-0013.json",
-   "count": 10988,
-   "bytes": 899791,
-   "south": 39.02,
-   "north": 39.4128
+   "count": 12608,
+   "bytes": 899760,
+   "south": 38.6736,
+   "north": 38.7003
   },
   {
    "file": "places/part-0014.json",
-   "count": 11004,
-   "bytes": 899768,
-   "south": 39.4127,
-   "north": 39.7395
+   "count": 12691,
+   "bytes": 899753,
+   "south": 38.7002,
+   "north": 38.7095
   },
   {
    "file": "places/part-0015.json",
-   "count": 11000,
-   "bytes": 899751,
-   "south": 39.7395,
-   "north": 40.1612
+   "count": 12656,
+   "bytes": 899742,
+   "south": 38.7094,
+   "north": 38.7182
   },
   {
    "file": "places/part-0016.json",
-   "count": 10779,
-   "bytes": 899760,
-   "south": 40.1611,
-   "north": 40.3191
+   "count": 12483,
+   "bytes": 899727,
+   "south": 38.7181,
+   "north": 38.7317
   },
   {
    "file": "places/part-0017.json",
-   "count": 10656,
-   "bytes": 899747,
-   "south": 40.319,
-   "north": 40.5993
+   "count": 12408,
+   "bytes": 899774,
+   "south": 38.7316,
+   "north": 38.746
   },
   {
    "file": "places/part-0018.json",
-   "count": 10756,
-   "bytes": 899807,
-   "south": 40.5992,
-   "north": 40.6939
+   "count": 12721,
+   "bytes": 899725,
+   "south": 38.746,
+   "north": 38.758
   },
   {
    "file": "places/part-0019.json",
-   "count": 10584,
-   "bytes": 899749,
-   "south": 40.6938,
-   "north": 40.8986
+   "count": 13067,
+   "bytes": 899726,
+   "south": 38.7579,
+   "north": 38.7709
   },
   {
    "file": "places/part-0020.json",
-   "count": 10911,
-   "bytes": 899771,
-   "south": 40.8985,
-   "north": 41.0413
+   "count": 13185,
+   "bytes": 899767,
+   "south": 38.7708,
+   "north": 38.7886
   },
   {
    "file": "places/part-0021.json",
-   "count": 11046,
-   "bytes": 899783,
-   "south": 41.0413,
-   "north": 41.1448
+   "count": 12946,
+   "bytes": 899733,
+   "south": 38.7885,
+   "north": 38.8135
   },
   {
    "file": "places/part-0022.json",
-   "count": 11216,
-   "bytes": 899785,
-   "south": 41.1447,
-   "north": 41.1772
+   "count": 12887,
+   "bytes": 899779,
+   "south": 38.8134,
+   "north": 38.8754
   },
   {
    "file": "places/part-0023.json",
-   "count": 11248,
-   "bytes": 899746,
-   "south": 41.1771,
-   "north": 41.2453
+   "count": 12616,
+   "bytes": 899726,
+   "south": 38.8753,
+   "north": 38.9804
   },
   {
    "file": "places/part-0024.json",
-   "count": 11025,
-   "bytes": 899753,
-   "south": 41.2452,
-   "north": 41.3398
+   "count": 12662,
+   "bytes": 899754,
+   "south": 38.9803,
+   "north": 39.1933
   },
   {
    "file": "places/part-0025.json",
-   "count": 10929,
-   "bytes": 899760,
-   "south": 41.3397,
-   "north": 41.4326
+   "count": 12974,
+   "bytes": 899761,
+   "south": 39.1933,
+   "north": 39.3951
   },
   {
    "file": "places/part-0026.json",
-   "count": 11202,
-   "bytes": 899745,
-   "south": 41.4326,
-   "north": 41.5506
+   "count": 12738,
+   "bytes": 899735,
+   "south": 39.395,
+   "north": 39.5599
   },
   {
    "file": "places/part-0027.json",
-   "count": 11048,
-   "bytes": 899795,
-   "south": 41.5505,
-   "north": 41.7416
+   "count": 12778,
+   "bytes": 899766,
+   "south": 39.5598,
+   "north": 39.7414
   },
   {
    "file": "places/part-0028.json",
-   "count": 8615,
-   "bytes": 706806,
-   "south": 41.7415,
+   "count": 13009,
+   "bytes": 899725,
+   "south": 39.7414,
+   "north": 39.9337
+  },
+  {
+   "file": "places/part-0029.json",
+   "count": 12713,
+   "bytes": 899754,
+   "south": 39.9338,
+   "north": 40.1741
+  },
+  {
+   "file": "places/part-0030.json",
+   "count": 12105,
+   "bytes": 899727,
+   "south": 40.174,
+   "north": 40.2523
+  },
+  {
+   "file": "places/part-0031.json",
+   "count": 12512,
+   "bytes": 899793,
+   "south": 40.2522,
+   "north": 40.4198
+  },
+  {
+   "file": "places/part-0032.json",
+   "count": 12505,
+   "bytes": 899797,
+   "south": 40.4197,
+   "north": 40.575
+  },
+  {
+   "file": "places/part-0033.json",
+   "count": 12290,
+   "bytes": 899751,
+   "south": 40.5749,
+   "north": 40.6465
+  },
+  {
+   "file": "places/part-0034.json",
+   "count": 12202,
+   "bytes": 899763,
+   "south": 40.6464,
+   "north": 40.7268
+  },
+  {
+   "file": "places/part-0035.json",
+   "count": 12262,
+   "bytes": 899738,
+   "south": 40.7267,
+   "north": 40.864
+  },
+  {
+   "file": "places/part-0036.json",
+   "count": 12476,
+   "bytes": 899738,
+   "south": 40.8639,
+   "north": 40.945
+  },
+  {
+   "file": "places/part-0037.json",
+   "count": 12430,
+   "bytes": 899785,
+   "south": 40.9449,
+   "north": 41.039
+  },
+  {
+   "file": "places/part-0038.json",
+   "count": 12629,
+   "bytes": 899732,
+   "south": 41.0389,
+   "north": 41.1162
+  },
+  {
+   "file": "places/part-0039.json",
+   "count": 12580,
+   "bytes": 899802,
+   "south": 41.1161,
+   "north": 41.1486
+  },
+  {
+   "file": "places/part-0040.json",
+   "count": 13023,
+   "bytes": 899743,
+   "south": 41.1485,
+   "north": 41.1653
+  },
+  {
+   "file": "places/part-0041.json",
+   "count": 13589,
+   "bytes": 899735,
+   "south": 41.1652,
+   "north": 41.1838
+  },
+  {
+   "file": "places/part-0042.json",
+   "count": 12937,
+   "bytes": 899806,
+   "south": 41.1837,
+   "north": 41.2217
+  },
+  {
+   "file": "places/part-0043.json",
+   "count": 13207,
+   "bytes": 899745,
+   "south": 41.2216,
+   "north": 41.2659
+  },
+  {
+   "file": "places/part-0044.json",
+   "count": 13197,
+   "bytes": 899734,
+   "south": 41.2659,
+   "north": 41.3006
+  },
+  {
+   "file": "places/part-0045.json",
+   "count": 12873,
+   "bytes": 899741,
+   "south": 41.3005,
+   "north": 41.3514
+  },
+  {
+   "file": "places/part-0046.json",
+   "count": 12740,
+   "bytes": 899728,
+   "south": 41.3514,
+   "north": 41.4036
+  },
+  {
+   "file": "places/part-0047.json",
+   "count": 12764,
+   "bytes": 899763,
+   "south": 41.4035,
+   "north": 41.4511
+  },
+  {
+   "file": "places/part-0048.json",
+   "count": 12497,
+   "bytes": 899738,
+   "south": 41.451,
+   "north": 41.5404
+  },
+  {
+   "file": "places/part-0049.json",
+   "count": 12909,
+   "bytes": 899783,
+   "south": 41.5404,
+   "north": 41.6062
+  },
+  {
+   "file": "places/part-0050.json",
+   "count": 12481,
+   "bytes": 899750,
+   "south": 41.6062,
+   "north": 41.7455
+  },
+  {
+   "file": "places/part-0051.json",
+   "count": 12595,
+   "bytes": 899752,
+   "south": 41.7454,
+   "north": 41.9532
+  },
+  {
+   "file": "places/part-0052.json",
+   "count": 3973,
+   "bytes": 284593,
+   "south": 41.9531,
    "north": 42.1597
   }
  ],
- "bytes": 25000533,
+ "bytes": 46171999,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -249,5 +417,5 @@
  "repository": "civic-perks-osm-pt",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 36122
+ "cells": 44256
 }
