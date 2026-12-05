@@ -1,10 +1,10 @@
 {
- "schema": "civic-perks.osm-places/country/1/index",
+ "schema": "civic-perks.osm-places/country/2/index",
  "country": {
   "iso": "PT",
   "name": "Portugal"
  },
- "at": "2026-12-05T03:02:24Z",
+ "at": "2026-12-05T12:52:50Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -13,97 +13,169 @@
   {
    "file": "places/part-0001.json",
    "count": 11405,
-   "bytes": 899769
+   "bytes": 899769,
+   "south": 28.4694,
+   "north": 37.0931
   },
   {
    "file": "places/part-0002.json",
    "count": 11397,
-   "bytes": 899723
+   "bytes": 899723,
+   "south": 37.093,
+   "north": 37.7467
   },
   {
    "file": "places/part-0003.json",
    "count": 10943,
-   "bytes": 899797
+   "bytes": 899797,
+   "south": 37.7466,
+   "north": 38.5458
   },
   {
    "file": "places/part-0004.json",
    "count": 11198,
-   "bytes": 899754
+   "bytes": 899754,
+   "south": 38.5458,
+   "north": 38.6847
   },
   {
    "file": "places/part-0005.json",
    "count": 11397,
-   "bytes": 899768
+   "bytes": 899768,
+   "south": 38.6847,
+   "north": 38.717
   },
   {
    "file": "places/part-0006.json",
    "count": 11269,
-   "bytes": 899820
+   "bytes": 899820,
+   "south": 38.7169,
+   "north": 38.7531
   },
   {
    "file": "places/part-0007.json",
    "count": 11290,
-   "bytes": 899788
+   "bytes": 899788,
+   "south": 38.753,
+   "north": 38.8524
   },
   {
    "file": "places/part-0008.json",
    "count": 10911,
-   "bytes": 899741
+   "bytes": 899741,
+   "south": 38.8523,
+   "north": 39.4058
   },
   {
    "file": "places/part-0009.json",
    "count": 11056,
-   "bytes": 899772
+   "bytes": 899772,
+   "south": 39.4058,
+   "north": 39.8702
   },
   {
    "file": "places/part-0010.json",
    "count": 10975,
-   "bytes": 899826
+   "bytes": 899826,
+   "south": 39.8701,
+   "north": 40.358
   },
   {
    "file": "places/part-0011.json",
    "count": 10990,
-   "bytes": 899755
+   "bytes": 899755,
+   "south": 40.3579,
+   "north": 40.6624
   },
   {
    "file": "places/part-0012.json",
    "count": 10863,
-   "bytes": 899756
+   "bytes": 899756,
+   "south": 40.6623,
+   "north": 40.9685
   },
   {
    "file": "places/part-0013.json",
    "count": 10900,
-   "bytes": 899761
+   "bytes": 899761,
+   "south": 40.9685,
+   "north": 41.1487
   },
   {
    "file": "places/part-0014.json",
    "count": 11271,
-   "bytes": 899814
+   "bytes": 899814,
+   "south": 41.1486,
+   "north": 41.2134
   },
   {
    "file": "places/part-0015.json",
    "count": 11047,
-   "bytes": 899777
+   "bytes": 899777,
+   "south": 41.2133,
+   "north": 41.3679
   },
   {
    "file": "places/part-0016.json",
    "count": 11146,
-   "bytes": 899731
+   "bytes": 899731,
+   "south": 41.3678,
+   "north": 41.5506
   },
   {
    "file": "places/part-0017.json",
    "count": 11049,
-   "bytes": 899754
+   "bytes": 899754,
+   "south": 41.5505,
+   "north": 41.8826
   },
   {
    "file": "places/part-0018.json",
    "count": 2175,
-   "bytes": 178170
+   "bytes": 178170,
+   "south": 41.883,
+   "north": 42.1597
   }
  ],
  "bytes": 15474276,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 40939,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 12441,
+    "bytes": 899788,
+    "south": 30.0578,
+    "north": 38.8447
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 12752,
+    "bytes": 899732,
+    "south": 38.8448,
+    "north": 40.4814
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 12969,
+    "bytes": 899783,
+    "south": 40.4814,
+    "north": 41.7991
+   },
+   {
+    "file": "cities/part-0004.json",
+    "count": 2777,
+    "bytes": 192857,
+    "south": 41.7992,
+    "north": 42.1621
+   }
+  ],
+  "bytes": 2892160,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
  "repository": "civic-perks-osm-pt",
  "repositoryOf": 1,
  "repositoryIndex": 1
