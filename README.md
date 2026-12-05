@@ -4,8 +4,8 @@ The named places and the cities of **Portugal** (PT), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 301,601 places in 28 part(s) of this repository
-- 40,936 cities, towns, villages and hamlets in 4 file(s) under `cities/`
+- 303,869 places in 28 part(s) of this repository
+- 40,939 cities, towns, villages and hamlets in 4 file(s) under `cities/`
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
