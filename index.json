@@ -4,7 +4,7 @@
   "iso": "PT",
   "name": "Portugal"
  },
- "at": "2026-12-05T16:00:19Z",
+ "at": "2026-12-05T20:22:56Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -276,5 +276,6 @@
  },
  "repository": "civic-perks-osm-pt",
  "repositoryOf": 1,
- "repositoryIndex": 1
+ "repositoryIndex": 1,
+ "cells": 47224
 }
